@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 🫶🏻</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(180deg, #ff9a76 0%, #ff6f61 35%, #c85a7c 68%, #4a3f6b 100%);
+      overflow: hidden;
+      color: #fff;
+      position: relative;
+      padding: 20px;
+    }
+
+    /* Sunset sea & sun backdrop */
+    .sun {
+      position: fixed;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff3b0 0%, #ffd166 45%, #ff8c42 100%);
+      bottom: 24%;
+      left: 50%;
+      transform: translateX(-50%);
+      box-shadow: 0 0 60px rgba(255, 209, 102, 0.7);
+      z-index: 0;
+    }
+
+    .sea {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 28%;
+      background: linear-gradient(180deg, rgba(138, 79, 125, 0.9) 0%, rgba(45, 35, 70, 0.98) 100%);
+      z-index: 1;
+    }
+
+    .sea::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 190px;
+      height: 100%;
+      background: repeating-linear-gradient(
+        180deg,
+        rgba(255, 224, 150, 0.35) 0px,
+        rgba(255, 224, 150, 0.35) 4px,
+        transparent 4px,
+        transparent 12px
+      );
+      filter: blur(2px);
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 390px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 26px;
+      padding: 32px 24px;
